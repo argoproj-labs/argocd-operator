@@ -81,8 +81,8 @@ Name | Default | Description
 --- | --- | ---
 Env | [Empty] | Environment to set for the applicationSet controller workloads
 [ExtraCommandArgs](#add-command-arguments-to-applicationsets-controller) | [Empty] | Extra Command arguments allows users to pass command line arguments to applicationSet workload. They get added to default command line arguments provided by the operator.
-Image | `quay.io/argoproj/argocd-applicationset` | The container image for the ApplicationSet controller. This overrides the `ARGOCD_APPLICATIONSET_IMAGE` environment variable.
-Version | *(recent ApplicationSet version)* | The tag to use with the ApplicationSet container image.
+Image | `quay.io/argoproj/argocd` | The container image for the ApplicationSet controller. Falls back to `.spec.Image`. This overrides the `ARGOCD_IMAGE` environment variable for the ApplicationSet controller.
+Version | same as `.spec.Version` | The tag to use with the ApplicationSet container image. Falls back to `.spec.Version` and the default Argo CD image version in that order if not specified.
 Resources | [Empty] | The container compute resources.
 LogLevel | info | The log level to be used by the ArgoCD Application Controller component. Valid options are debug, info, error, and warn.
 LogFormat | text | The log format to be used by the ArgoCD Application Controller component. Valid options are text or json.
