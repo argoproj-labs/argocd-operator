@@ -324,7 +324,7 @@ vs-ssh.visualstudio.com ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC7Hr1oTWqNqOlzGJOf
 	ArgoCDDefaultWebTerminalEnabled = "false"
 
 	// GitOpsPromoterDefaultImageName is the default image name for the GitOps Promoter
-	GitOpsPromoterDefaultImageName = "quay.io/argoprojlabs/gitops-promoter:v0.35.1"
+	GitOpsPromoterDefaultImageName = "quay.io/argoprojlabs/gitops-promoter:v0.35.3"
 
 	// GitopsPromoterExtensionInstallerName is the default url for the GitOps Promoter extension
 	GitopsPromoterExtensionURL = "https://github.com/argoproj-labs/gitops-promoter/releases/download/v0.35.1/gitops-promoter-argocd-extension.tar.gz"

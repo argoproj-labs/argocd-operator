@@ -41,8 +41,8 @@ github.com/antlr4-go/antlr/v4 v4.13.1 h1:SqQKkuVZ+zWkMMNkjy5FZe5mr5WURWnlpmOuzYW
 github.com/antlr4-go/antlr/v4 v4.13.1/go.mod h1:GKmUxMtwp6ZgGwZSva4eWPC5mS6vUAmOABFgjdkM7Nw=
 github.com/argoproj-labs/argocd-image-updater v1.3.4 h1:UCl/m1Re1g1NaV36ekmpsutCroyAhE1Qa2lpuxe+oWI=
 github.com/argoproj-labs/argocd-image-updater v1.3.4/go.mod h1:ib6UELbp6i5pL7vvThlkM0ObxkQg7R9moZV4xBlPF3k=
-github.com/argoproj-labs/gitops-promoter v0.35.1 h1:00XmvFJ73uZM/M3NWiFd/vWUTwz6BeB7Em0rOFjmAiA=
-github.com/argoproj-labs/gitops-promoter v0.35.1/go.mod h1:huDfG3PS96RrsTjXSveCSrIMB8jOcmYgPv8QKcoNcpU=
+github.com/argoproj-labs/gitops-promoter v0.35.3 h1:tjzX0ix3AKSGfH/tP5/rlNhfoQOoFEHKld1m/4XJ900=
+github.com/argoproj-labs/gitops-promoter v0.35.3/go.mod h1:IJbkGzQTTTM5PVF8Ti1fcRewQWnlEEFg3QJW2/4LEk8=
 github.com/argoproj/argo-cd/gitops-engine v0.0.0-20261118185405-71576a24e898 h1:1nrAvdTArKdOIvh0kO8jLl1zgUz64wfHSV5yR1iNDSM=
 github.com/argoproj/argo-cd/gitops-engine v0.0.0-20261118185405-71576a24e898/go.mod h1:82V3IWWHhEYbog1362JW9GqNgsbXU1jH/FBWSH2m7L8=
 github.com/argoproj/argo-cd/v3 v3.5.8 h1:RJYooz62wX0S1A7LpgwQ2unap5doaWxvtrpyfh81P3c=
