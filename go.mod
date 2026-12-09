@@ -1,6 +1,6 @@
 module github.com/argoproj-labs/argocd-operator
 
-go 1.26.5
+go 1.26.11
 
 require (
 	github.com/argoproj/argo-cd/gitops-engine v0.7.1-0.20250908182407-97ad5b59a627
@@ -32,7 +32,7 @@ require (
 )
 
 require (
-	github.com/argoproj-labs/gitops-promoter v0.35.1
+	github.com/argoproj-labs/gitops-promoter v0.35.3
 	github.com/openshift/library-go v0.0.0-20260703081820-c6cd1a243d2d
 )
 
